@@ -21,6 +21,12 @@
       "purpose": "any"
     },
     {
+      "src": "/og.png",
+      "sizes": "92x92",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
       "src": "/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml"

@@ -1,6 +1,6 @@
 ---
 import { site } from '@/data/site';
-const { title, description, path = '/', image = '/dosu-logo-512.png', type = 'website', jsonLd = [] } = Astro.props;
+const { title, description, path = '/', image = '/og.png', type = 'website', jsonLd = [] } = Astro.props;
 const absoluteImage = new URL(image, site.url).toString();
 const canonical = new URL(path, site.url).toString();
 const fullTitle = title === site.name ? title : `${title} | ${site.name}`;
